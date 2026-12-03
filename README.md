@@ -60,6 +60,10 @@ Para garantizar la exactitud algorítmica, evaluamos los estados de las variable
 
 El código fuente principal está desarrollado en **Python 3** aplicando el diseño descendente (*Top-Down*) y la programación estructurada con funciones modulares.
 
+## Evidencias de ejecución en la terminal
+
+![Evidencia de la solución](Evidencia_resultado_terminal.png)
+
 ### Requisitos Previos:
 * Tener instalado **Python 3.14** o superior.
 * La solución fue probada con Python 3.14.7
