@@ -13,7 +13,7 @@
 ## 📝 Descripción del Problema
 El sistema gestiona la matriz del menú de un restaurante estructurada bajo el formato `[Nombre del producto, Categoría, Precio base]`. El programa implementa la lógica de negocio modular para aplicar un **15 % de descuento** a los productos que cumplan simultáneamente dos condiciones lógicas (operador `AND`):
 1. Pertenecer a una **categoría objetivo** previamente definida (ej. *"Plato Fuerte"*).
-2. Tener un **precio base estrictamente mayor a un umbral** establecido (ej. *$25,000.00*).
+2. Tener un **precio base estrictamente mayor a un umbral** establecido (ej. *$25.000,00*).
 
 ---
 
@@ -47,13 +47,13 @@ Para garantizar la exactitud algorítmica, evaluamos los estados de las variable
 
 | Iteración | Variable producto (Nombre) | Variable producto (Categoría) | Variable producto (`precio_base`) | Condición 1: `categoria == "Plato Fuerte"` | Condición 2: `precio_base > 25000.0` | Evaluación Lógica (C1 AND C2) | Variable `descuento` | Variable `precio_final` | Estado Promoción |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Bandeja Paisa | Plato Fuerte | \$ 32,000.00 | V | V | VERDADERO | \$ 4,800.00 | \$ 27,200.00 | Aplicó 15% |
-| 2 | Sancocho Criollo | Plato Fuerte | \$ 22,000.00 | V | F | FALSO | \$ 0.00 | \$ 22,000.00 | No Aplica |
-| 3 | Ceviche Mixto | Entrada | \$ 28,000.00 | F | V | FALSO | \$ 0.00 | \$ 28,000.00 | No Aplica |
-| 4 | Empanada Gourmet | Entrada | \$ 8,000.00 | F | F | FALSO | \$ 0.00 | \$ 8,000.00 | No Aplica |
-| 5 | Lomo al Trapo | Plato Fuerte | \$ 45,000.00 | V | V | VERDADERO | \$ 6,750.00 | \$ 38,250.00 | Aplicó 15% |
-| 6 | Flan de Coco | Postre | \$ 12,000.00 | F | F | FALSO | \$ 0.00 | \$ 12,000.00 | No Aplica |
-| 7 | Jugo Natural | Bebida | \$ 7,000.00 | F | F | FALSO | \$ 0.00 | \$ 7,000.00 | No Aplica |
+| 1 | Bandeja Paisa | Plato Fuerte | \$ 32.000,00 | V | V | VERDADERO | \$ 4.800,00 | \$ 27.200,00 | Aplicó 15% |
+| 2 | Sancocho Criollo | Plato Fuerte | \$ 22.000,00 | V | F | FALSO | \$ 0.00 | \$ 22.000,00 | No Aplica |
+| 3 | Ceviche Mixto | Entrada | \$ 28.000,00 | F | V | FALSO | \$ 0.00 | \$ 28.000,00 | No Aplica |
+| 4 | Empanada Gourmet | Entrada | \$ 8.000,00 | F | F | FALSO | \$ 0.00 | \$ 8.000,00 | No Aplica |
+| 5 | Lomo al Trapo | Plato Fuerte | \$ 45.000,00 | V | V | VERDADERO | \$ 6.750,00 | \$ 38.250,00 | Aplicó 15% |
+| 6 | Flan de Coco | Postre | \$ 12.000,00 | F | F | FALSO | \$ 0.00 | \$ 12.000,00 | No Aplica |
+| 7 | Jugo Natural | Bebida | \$ 7.000,00 | F | F | FALSO | \$ 0.00 | \$ 7.000,00 | No Aplica |
 
 
 ## 🛠️ Estructura del Código y Ejecución
@@ -61,7 +61,8 @@ Para garantizar la exactitud algorítmica, evaluamos los estados de las variable
 El código fuente principal está desarrollado en **Python 3** aplicando el diseño descendente (*Top-Down*) y la programación estructurada con funciones modulares.
 
 ### Requisitos Previos:
-* Tener instalado **Python 3.1** o superior.
+* Tener instalado **Python 3.14** o superior.
+* La solución fue probada con Python 3.14.7
 
 ### Instrucciones de Ejecución:
 1. Clonar el repositorio localmente o descargar el archivo Problema2_Restaurante.py.
