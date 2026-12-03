@@ -74,6 +74,5 @@ El código fuente principal está desarrollado en **Python 3** aplicando el dise
 3. Ejecutar el siguiente comando:
 ```bash
 python Problema2_Restaurante.py
-´´´
 
 
