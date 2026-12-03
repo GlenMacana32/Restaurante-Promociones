@@ -35,7 +35,7 @@ El siguiente diagrama representa la carga de la matriz, el recorrido de los prod
 
 ![Diagrama de flujo de la solución](diagrama_flujo_descuento_menu.png)
 
-##  Pruebas de escritorio
+## 🧪 Pruebas de escritorio
 
 Para garantizar la exactitud algorítmica, evaluamos los estados de las variables en memoria utilizando los valores de entrada reales del programa.
 
@@ -48,12 +48,12 @@ Para garantizar la exactitud algorítmica, evaluamos los estados de las variable
 | Iteración | Variable producto (Nombre) | Variable producto (Categoría) | Variable producto (`precio_base`) | Condición 1: `categoria == "Plato Fuerte"` | Condición 2: `precio_base > 25000.0` | Evaluación Lógica (C1 AND C2) | Variable `descuento` | Variable `precio_final` | Estado Promoción |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | Bandeja Paisa | Plato Fuerte | \$ 32.000,00 | V | V | VERDADERO | \$ 4.800,00 | \$ 27.200,00 | Aplicó 15% |
-| 2 | Sancocho Criollo | Plato Fuerte | \$ 22.000,00 | V | F | FALSO | \$ 0.00 | \$ 22.000,00 | No Aplica |
-| 3 | Ceviche Mixto | Entrada | \$ 28.000,00 | F | V | FALSO | \$ 0.00 | \$ 28.000,00 | No Aplica |
-| 4 | Empanada Gourmet | Entrada | \$ 8.000,00 | F | F | FALSO | \$ 0.00 | \$ 8.000,00 | No Aplica |
+| 2 | Sancocho Criollo | Plato Fuerte | \$ 22.000,00 | V | F | FALSO | \$ 0,00 | \$ 22.000,00 | No Aplica |
+| 3 | Ceviche Mixto | Entrada | \$ 28.000,00 | F | V | FALSO | \$ 0,00 | \$ 28.000,00 | No Aplica |
+| 4 | Empanada Gourmet | Entrada | \$ 8.000,00 | F | F | FALSO | \$ 0,00 | \$ 8.000,00 | No Aplica |
 | 5 | Lomo al Trapo | Plato Fuerte | \$ 45.000,00 | V | V | VERDADERO | \$ 6.750,00 | \$ 38.250,00 | Aplicó 15% |
-| 6 | Flan de Coco | Postre | \$ 12.000,00 | F | F | FALSO | \$ 0.00 | \$ 12.000,00 | No Aplica |
-| 7 | Jugo Natural | Bebida | \$ 7.000,00 | F | F | FALSO | \$ 0.00 | \$ 7.000,00 | No Aplica |
+| 6 | Flan de Coco | Postre | \$ 12.000,00 | F | F | FALSO | \$ 0,00 | \$ 12.000,00 | No Aplica |
+| 7 | Jugo Natural | Bebida | \$ 7.000,00 | F | F | FALSO | \$ 0,00 | \$ 7.000,00 | No Aplica |
 
 
 ## 🛠️ Estructura del Código y Ejecución
@@ -65,11 +65,11 @@ El código fuente principal está desarrollado en **Python 3** aplicando el dise
 ![Evidencia de la solución](Evidencia_resultado_terminal.png)
 
 ### Requisitos Previos:
-* Tener instalado **Python 3.14** o superior.
+* Tener instalado **Python 3.10** o una versión superior.
 * La solución fue probada con Python 3.14.7
 
 ### Instrucciones de Ejecución:
-1. Clonar el repositorio localmente o descargar el archivo Problema2_Restaurante.py.
+1. Clonar el repositorio localmente o descargar el archivo ```Problema2_Restaurante.py.´´´
 2. Abrir la consola de comandos o terminal en el directorio del proyecto.
 3. Ejecutar el siguiente comando:
 ```bash
